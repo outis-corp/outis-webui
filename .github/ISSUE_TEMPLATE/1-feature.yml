@@ -1,0 +1,41 @@
+name: Feature
+description: Something new that works for Ankur or the lab. Starts with a spec (spec-kit).
+type: Feature
+projects: ["outis-corp/1"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: One plain-English sentence. What is wrong or missing today, and for whom?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Done when
+      description: What is true when this is delivered (deployed and checked)?
+    validations:
+      required: true
+  - type: dropdown
+    id: goal
+    attributes:
+      label: Goal
+      options: [G1, G2, G3, G4, G5]
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      description: L1 may start now; L2 only in the approved sprint plan; L3 only after an approved D-xx.
+      options: [L1, L2, L3]
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Owner
+      description: The one officer accountable (docs/accountability.md). Add the matching owner:<role> label.
+    validations:
+      required: true

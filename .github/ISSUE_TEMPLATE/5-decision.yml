@@ -1,0 +1,25 @@
+name: Decision
+description: A choice only Ankur can make (an L3 D-xx). It shows in his inbox on the board.
+type: Decision
+labels: ["status:needs-ceo"]
+projects: ["outis-corp/1"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: The decision
+      description: One plain-English question.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+      description: "Two to four options. For each: what happens, cost to Ankur, how to undo. Mark one (Recommended)."
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: The issue, spec or PR this decides.

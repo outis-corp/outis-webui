@@ -1,0 +1,26 @@
+name: Research
+description: A question to answer from credible sources before anything is built.
+type: Research
+projects: ["outis-corp/1"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What must we know, and what decision does the answer feed?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: For example, a cited note in docs/research/ with a recommendation.
+    validations:
+      required: true
+  - type: dropdown
+    id: goal
+    attributes:
+      label: Goal
+      options: [G1, G2, G3, G4, G5]
+    validations:
+      required: true
