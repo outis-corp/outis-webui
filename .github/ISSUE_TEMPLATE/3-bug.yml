@@ -1,0 +1,26 @@
+name: Bug
+description: Something that worked and is broken now.
+type: Bug
+projects: ["outis-corp/1"]
+body:
+  - type: textarea
+    id: broken
+    attributes:
+      label: What is broken
+      description: What happens, and what should happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to see it
+      description: Exact steps or commands, and what they printed. No secrets, tokens or keys.
+    validations:
+      required: true
+  - type: dropdown
+    id: goal
+    attributes:
+      label: Goal
+      options: [G1, G2, G3, G4, G5]
+    validations:
+      required: true

@@ -1,0 +1,32 @@
+name: Task
+description: A small, clear piece of work that needs no spec.
+type: Task
+projects: ["outis-corp/1"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What and why
+      description: One or two plain-English sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+    validations:
+      required: true
+  - type: dropdown
+    id: goal
+    attributes:
+      label: Goal
+      options: [G1, G2, G3, G4, G5]
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options: [L1, L2, L3]
+    validations:
+      required: true

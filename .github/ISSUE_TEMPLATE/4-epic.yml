@@ -1,0 +1,24 @@
+name: Epic
+description: A large result split into sub-issues (Features and Tasks), possibly across repos.
+type: Epic
+projects: ["outis-corp/1"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: The result for the CEO or the lab, in one plain-English sentence.
+    validations:
+      required: true
+  - type: textarea
+    id: parts
+    attributes:
+      label: Parts
+      description: The sub-issues you expect. Add each one as a sub-issue of this Epic, not as a checklist.
+  - type: dropdown
+    id: goal
+    attributes:
+      label: Goal
+      options: [G1, G2, G3, G4, G5]
+    validations:
+      required: true
