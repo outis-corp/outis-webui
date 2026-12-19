@@ -7,7 +7,7 @@ body:
     id: outcome
     attributes:
       label: Outcome
-      description: The result for Ankur or the lab, in one plain-English sentence.
+      description: The result for the CEO or the lab, in one plain-English sentence.
     validations:
       required: true
   - type: textarea
