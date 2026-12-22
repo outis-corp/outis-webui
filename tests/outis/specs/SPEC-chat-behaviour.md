@@ -56,8 +56,8 @@ returning a one-page PDF reading "Outis report".
   below itself (`ToolResultFiles.svelte`), as it already did for embeds.
 
 Not covered: ml4t-env's `/file` returns a `.pdf` as text, not bytes, so PDFs from that
-container do not reach this path until its `IMAGE_TYPES` gains `.pdf` (container frozen
-until 25 Dec 2026).
+container do not reach this path. Not planned: the course is finished and the container is
+being retired (outis-owui#91).
 
 ## Documents sent once
 
